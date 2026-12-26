@@ -1,0 +1,324 @@
+{
+  "items": [
+    {
+      "key": "curated/H_P08.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "H_P08.jpg",
+      "url": "data/refs/H_P08.jpg",
+      "width": 1440,
+      "height": 1080,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0000.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0000.jpg",
+      "url": "data/refs/N1_0000.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0115.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0115.jpg",
+      "url": "data/refs/N1_0115.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0186.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0186.jpg",
+      "url": "data/refs/N1_0186.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0452.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0452.jpg",
+      "url": "data/refs/N1_0452.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0582.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0582.jpg",
+      "url": "data/refs/N1_0582.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0728.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0728.jpg",
+      "url": "data/refs/N1_0728.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_0838.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_0838.jpg",
+      "url": "data/refs/N1_0838.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_1105.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_1105.jpg",
+      "url": "data/refs/N1_1105.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_1130.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_1130.jpg",
+      "url": "data/refs/N1_1130.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_1522.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_1522.jpg",
+      "url": "data/refs/N1_1522.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_1572.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_1572.jpg",
+      "url": "data/refs/N1_1572.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N1_1592.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N1_1592.jpg",
+      "url": "data/refs/N1_1592.jpg",
+      "width": 1080,
+      "height": 1920,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N2_1850.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N2_1850.jpg",
+      "url": "data/refs/N2_1850.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N2_1885.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N2_1885.jpg",
+      "url": "data/refs/N2_1885.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N3_0854.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N3_0854.jpg",
+      "url": "data/refs/N3_0854.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N3_0995.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N3_0995.jpg",
+      "url": "data/refs/N3_0995.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N3_1349.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N3_1349.jpg",
+      "url": "data/refs/N3_1349.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/N3_1370.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "N3_1370.jpg",
+      "url": "data/refs/N3_1370.jpg",
+      "width": 720,
+      "height": 1280,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/P_P01.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "P_P01.jpg",
+      "url": "data/refs/P_P01.jpg",
+      "width": 1080,
+      "height": 1440,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/P_P03.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "P_P03.jpg",
+      "url": "data/refs/P_P03.jpg",
+      "width": 1080,
+      "height": 1440,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V1_00012.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V1_00012.jpg",
+      "url": "data/refs/V1_00012.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V1_00408.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V1_00408.jpg",
+      "url": "data/refs/V1_00408.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V1_00684.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V1_00684.jpg",
+      "url": "data/refs/V1_00684.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V1_00948.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V1_00948.jpg",
+      "url": "data/refs/V1_00948.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V2_00828.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V2_00828.jpg",
+      "url": "data/refs/V2_00828.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V2_01356.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V2_01356.jpg",
+      "url": "data/refs/V2_01356.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V3_00144.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V3_00144.jpg",
+      "url": "data/refs/V3_00144.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V3_00540.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V3_00540.jpg",
+      "url": "data/refs/V3_00540.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V3_01452.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V3_01452.jpg",
+      "url": "data/refs/V3_01452.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V3_01764.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V3_01764.jpg",
+      "url": "data/refs/V3_01764.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    },
+    {
+      "key": "curated/V4_00060.jpg",
+      "source": "curated",
+      "group": "精选参考",
+      "name": "V4_00060.jpg",
+      "url": "data/refs/V4_00060.jpg",
+      "width": 960,
+      "height": 540,
+      "rotate_deg": 0
+    }
+  ]
+}

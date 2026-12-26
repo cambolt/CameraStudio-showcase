@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Camera Studio · 室内 3D 交互式取景与流水化出图</title>
+  <link rel="stylesheet" href="styles.css">
+  <style id="staticModeStyle">
+    #workerChip, #btnQueueDrawer, #btnAutoGen, #btnResetSceneCams,
+    #btnDraft, #btnDirectRender, #btnSaveAsNew, #btnOverwriteCam,
+    #btnExportSkp, #btnDeleteCam, #btnSheetSelectAll, #btnSheetSelectNone,
+    #btnDeleteUnselected, #btnBatchMissingThumb, #btnBatchQueueHd,
+    #btnBatchUltra, #btnExportGallery, #btnCmpBind, #btnCmpRenderNow,
+    #btnRevDelete, .card-check, .card-actions [data-act="del"],
+    #reviewModal .review-actions label.chk {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="7" width="22" height="16" rx="2.5"></rect>
+        <circle cx="14" cy="15" r="4.5"></circle>
+        <path d="M9 7l2-3h6l2 3"></path>
+      </svg>
+      <span>Camera Studio</span>
+    </div>
+    <select id="projectSelect" class="sel compact" title="切换挂载户型工程"></select>
+    <nav class="tabs" id="mainTabs">
+      <button class="tab active" data-tab="studio">3D 取景器</button>
+      <button class="tab" data-tab="sheet">预览图墙 <span id="tabCamCount" class="pill">0</span></button>
+      <button class="tab" data-tab="compare">实拍对比</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="worker-chip" id="workerChip" title="常驻 bpy Cycles Worker 状态">
+      <span class="dot" id="workerDot"></span>
+      <span id="workerText">Cycles 未启动</span>
+      <button id="btnStartWorker" class="btn-xs">预热</button>
+    </div>
+    <button id="btnQueueDrawer" class="btn compact">队列 <span id="queueBadge" class="pill accent">0</span></button>
+    <span class="pill" style="background:#254d44;color:#d6f5ec;margin-right:6px">在线只读展示版</span>
+    <a id="topGalleryLink" class="btn compact" href="../">← 返回渲染画册</a>
+  </header>
+
+  <main class="workspace">
+    <!-- TAB 1: 3D STUDIO -->
+    <section id="viewStudio" class="view active studio-grid">
+      <aside class="panel left-panel">
+        <div class="panel-head">
+          <strong>机位与空间</strong>
+          <button id="btnAutoGen" class="btn-xs primary" title="按 8 大类专业模板批量生成候选机位">自动布机</button>
+        </div>
+        <div class="filter-row">
+          <select id="treeRoomFilter" class="sel"></select>
+          <select id="treePresetFilter" class="sel"></select>
+        </div>
+        <div class="filter-row">
+          <select id="treeStatusFilter" class="sel">
+            <option value="">全部状态</option>
+            <option value="approved">已入围</option>
+            <option value="pending">待筛</option>
+            <option value="needs_review">遮挡待复核</option>
+            <option value="starred">已打星 (≥1★)</option>
+          </select>
+          <button id="btnResetSceneCams" class="btn-xs" title="恢复 scene.json 原始机位">重置</button>
+        </div>
+        <div class="cam-list" id="camList"></div>
+
+        <details class="group-section">
+          <summary>模型分组显隐 <span id="groupCount" class="muted"></span></summary>
+          <div class="group-actions">
+            <button id="btnRoofQuick" class="btn-xs">屋顶/吊顶开关</button>
+            <button id="btnGroupsAllOn" class="btn-xs">全显</button>
+          </div>
+          <div id="groupList" class="group-list"></div>
+        </details>
+      </aside>
+
+      <div class="center-stage">
+        <div class="stage-toolbar">
+          <div class="seg-group">
+            <button id="modeOrbit" class="btn-xs active">环绕 Orbit</button>
+            <button id="modeWalk" class="btn-xs">漫游 WASD</button>
+          </div>
+          <div class="seg-group" id="walkHeights">
+            <button class="btn-xs" data-h="1050">坐姿 1.05m</button>
+            <button class="btn-xs active" data-h="1500">人眼 1.50m</button>
+          </div>
+          <label class="chk"><input type="checkbox" id="chkRoof" checked> 显示屋顶/吊顶</label>
+          <select id="guideSelect" class="sel compact">
+            <option value="none">无辅助线</option>
+            <option value="thirds" selected>三分线</option>
+            <option value="golden">黄金分割</option>
+            <option value="center">十字中轴</option>
+          </select>
+          <label class="chk"><input type="checkbox" id="chkMinimap" checked> 2D 小地图</label>
+          <div class="spacer"></div>
+          <span id="walkHud" class="muted small">Z 1500mm</span>
+          <span id="viewportHint" class="muted small">右键旋转镜头 · WASD 平移 · Z/X 升降高度</span>
+        </div>
+
+        <div class="viewport-wrap" id="viewportWrap">
+          <div class="aspect-frame" id="aspectFrame">
+            <canvas id="glCanvas" tabindex="0"></canvas>
+            <svg class="guide-overlay" id="guideOverlay" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+            <div class="curtain-layer" id="curtainLayer" hidden>
+              <img id="draftImg" alt="Cycles 草图">
+              <div class="curtain-handle" id="curtainHandle"><span>⇄</span></div>
+              <div class="curtain-tag left">WebGL 实时</div>
+              <div class="curtain-tag right" id="draftTag">Cycles 草图</div>
+            </div>
+          </div>
+
+          <div class="minimap-box" id="minimapBox">
+            <div class="minimap-head">
+              <span>平面定位 <span class="muted small">点击机位直接游走</span></span>
+              <button id="btnMinimapExpand" class="btn-xs" title="展开/收起小地图">⛶</button>
+            </div>
+            <canvas id="minimapCanvas" width="420" height="290"></canvas>
+          </div>
+
+          <div class="loading-toast" id="sceneLoading">正在载入 3D 场景…</div>
+        </div>
+
+        <div class="action-bar">
+          <button id="btnDraft" class="btn">⚡ 出草图 (~1s)</button>
+          <button id="btnDirectRender" class="btn primary">📸 直接出高清图</button>
+          <button id="btnCurtainClose" class="btn" hidden>关闭草图叠层</button>
+          <label id="curtainOpacityWrap" class="chk" hidden>透明度 <input type="range" id="curtainOpacity" min="10" max="100" value="100"></label>
+          <div class="spacer"></div>
+          <button id="btnSaveAsNew" class="btn">＋ 另存新机位</button>
+          <button id="btnOverwriteCam" class="btn">保存机位</button>
+          <button id="btnExportSkp" class="btn">导出 SKP</button>
+        </div>
+      </div>
+
+      <aside class="panel right-panel">
+        <div class="panel-head">
+          <strong>相机与画面参数</strong>
+          <span id="camIdBadge" class="muted small"></span>
+        </div>
+
+        <div class="field">
+          <label>机位名称</label>
+          <input type="text" id="inpLabel" class="inp">
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>所属房间</label>
+            <select id="inpRoom" class="sel"></select>
+          </div>
+          <div class="field">
+            <label>预设类别</label>
+            <select id="inpPreset" class="sel"></select>
+          </div>
+        </div>
+
+        <div class="sub-head">坐标（mm，Z 轴向上）</div>
+        <div class="grid3">
+          <div class="field"><label>Eye X</label><input type="number" step="10" id="eyeX" class="inp num"></div>
+          <div class="field"><label>Eye Y</label><input type="number" step="10" id="eyeY" class="inp num"></div>
+          <div class="field"><label>Eye Z</label><input type="number" step="10" id="eyeZ" class="inp num"></div>
+        </div>
+        <div class="grid3">
+          <div class="field"><label>Tgt X</label><input type="number" step="10" id="tgtX" class="inp num"></div>
+          <div class="field"><label>Tgt Y</label><input type="number" step="10" id="tgtY" class="inp num"></div>
+          <div class="field"><label>Tgt Z</label><input type="number" step="10" id="tgtZ" class="inp num"></div>
+        </div>
+
+        <div class="sub-head">镜头与构图</div>
+        <div class="field">
+          <label class="row-between"><span>焦距（mm，全画幅 36mm 等效）</span><b id="lensVal">18 mm</b></label>
+          <input type="range" id="inpLens" min="12" max="85" step="0.5" value="18">
+        </div>
+        <div class="field">
+          <label>画幅比例</label>
+          <div class="aspect-btns" id="aspectBtns">
+            <button class="btn-xs" data-w="1800" data-h="1120">1800×1120</button>
+            <button class="btn-xs" data-w="1920" data-h="1080">16:9</button>
+            <button class="btn-xs" data-w="1800" data-h="1200">3:2</button>
+            <button class="btn-xs" data-w="1600" data-h="1200">4:3</button>
+            <button class="btn-xs" data-w="1080" data-h="1920">9:16 竖屏</button>
+            <button class="btn-xs" data-w="1200" data-h="1200">1:1</button>
+          </div>
+          <div class="grid2 mt4">
+            <input type="number" id="inpWidth" class="inp num" step="2" min="160">
+            <input type="number" id="inpHeight" class="inp num" step="2" min="160">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="chk"><input type="checkbox" id="chkOrtho"> 正交投影（鸟瞰/俯视）</label>
+          <div id="orthoWrap" hidden class="mt4">
+            <label>正交宽度 (mm)</label>
+            <input type="number" id="inpOrthoWidth" class="inp num" step="100" min="500">
+          </div>
+        </div>
+
+        <div class="field" id="twoPointWrap">
+          <label class="chk"><input type="checkbox" id="chkTwoPoint" checked> 两点透视（锁定水平视线，垂直墙线拉直）</label>
+          <label class="row-between mt4"><span>垂直平移 shift_y</span><b id="shiftYVal">0.030</b></label>
+          <input type="range" id="inpShiftY" min="-0.25" max="0.25" step="0.005" value="0.03">
+        </div>
+
+        <div class="sub-head">灯光与曝光</div>
+        <div class="field">
+          <label>灯光氛围预设</label>
+          <select id="inpLighting" class="sel"></select>
+        </div>
+        <div class="field">
+          <label class="row-between"><span>曝光 EV 覆盖（空=随预设）</span><b id="expVal">默认</b></label>
+          <div class="row-gap">
+            <input type="range" id="inpExposure" min="-4" max="2" step="0.05" value="-1.49" style="flex:1">
+            <button id="btnResetExp" class="btn-xs">默认</button>
+          </div>
+        </div>
+
+        <div class="sub-head">筛选状态与参考绑定</div>
+        <div class="grid2">
+          <div class="field">
+            <label>星标评级</label>
+            <div class="stars" id="inspectorStars"></div>
+          </div>
+          <div class="field">
+            <label>审核状态</label>
+            <select id="inpStatus" class="sel">
+              <option value="pending">待筛</option>
+              <option value="approved">已入围</option>
+              <option value="needs_review">待复核</option>
+              <option value="archived">归档</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>关联实拍参考图</label>
+          <select id="inpRefImage" class="sel"></select>
+        </div>
+        <div class="field">
+          <label>备注</label>
+          <textarea id="inpNotes" class="inp" rows="2"></textarea>
+        </div>
+        <div class="row-gap mt8">
+          <button id="btnDeleteCam" class="btn-xs danger">删除此机位</button>
+          <div class="spacer"></div>
+          <span id="vfovReadout" class="muted small"></span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- TAB 2: CONTACT SHEET / RENDER REVIEW QUEUE -->
+    <section id="viewSheet" class="view sheet-view">
+      <div class="sheet-toolbar">
+        <select id="sheetRoomFilter" class="sel compact"></select>
+        <select id="sheetPresetFilter" class="sel compact"></select>
+        <select id="sheetStatusFilter" class="sel compact">
+          <option value="">全部状态</option>
+          <option value="queued_sel">已选入渲染队列</option>
+          <option value="unselected">未勾选</option>
+          <option value="approved">已入围</option>
+          <option value="starred">已打星 (≥1★)</option>
+          <option value="pending">待筛</option>
+          <option value="needs_review">遮挡待复核</option>
+        </select>
+        <button id="btnSheetSelectAll" class="btn-xs">全选当前</button>
+        <button id="btnSheetSelectNone" class="btn-xs">清空勾选</button>
+        <button id="btnDeleteUnselected" class="btn-xs danger">删除未勾选</button>
+        <label class="chk"><input type="checkbox" id="chkForceRender"> 强制重渲</label>
+        <div class="spacer"></div>
+        <span id="sheetStats" class="muted small"></span>
+        <button id="btnStartReview" class="btn">🔍 逐张过镜审核</button>
+        <button id="btnBatchMissingThumb" class="btn">快渲缺失 thumb</button>
+        <button id="btnBatchQueueHd" class="btn primary">🚀 渲染审核队列 HD</button>
+        <button id="btnBatchUltra" class="btn">Ultra</button>
+        <button id="btnExportGallery" class="btn">🎨 生成静态展示页</button>
+        <a id="sheetGalleryLink" class="btn" href="../">← 返回渲染画册</a>
+      </div>
+      <div id="sheetGrid" class="sheet-grid"></div>
+    </section>
+
+    <!-- TAB 3: REAL-CAPTURE COMPARE -->
+    <section id="viewCompare" class="view compare-view">
+      <div class="sheet-toolbar">
+        <label>选择机位</label>
+        <select id="cmpCamSelect" class="sel" style="min-width:240px"></select>
+        <label>渲染档位</label>
+        <select id="cmpTierSelect" class="sel compact">
+          <option value="vertical_hd">vertical_hd (1080×1920)</option>
+          <option value="hd">hd</option>
+          <option value="preview">preview</option>
+          <option value="thumb" selected>thumb</option>
+          <option value="draft">draft</option>
+        </select>
+        <label>实拍参考</label>
+        <select id="cmpRefSelect" class="sel" style="min-width:220px"></select>
+        <button id="btnCmpRotate" class="btn-xs">旋转 90°</button>
+        <button id="btnCmpBind" class="btn-xs primary">绑定到此机位</button>
+        <div class="spacer"></div>
+        <div class="seg-group">
+          <button id="cmpModeSide" class="btn-xs active">并排对比</button>
+          <button id="cmpModeSplit" class="btn-xs">叠层拉帘</button>
+        </div>
+        <button id="btnCmpRenderNow" class="btn-xs">重渲此机位</button>
+      </div>
+      <div class="compare-stage" id="compareStage">
+        <div class="compare-pane">
+          <div class="pane-label">3D 渲染成图</div>
+          <div class="img-box"><img id="cmpRenderImg" alt="渲染图"><div id="cmpRenderEmpty" class="empty-msg">尚未渲染此档位，请点击「重渲此机位」</div></div>
+        </div>
+        <div class="compare-pane">
+          <div class="pane-label" id="cmpRefLabel">实拍参考帧</div>
+          <div class="img-box"><img id="cmpRefImg" alt="实拍参考"></div>
+        </div>
+      </div>
+      <div class="compare-split-stage" id="compareSplitStage" hidden>
+        <div class="split-frame" id="cmpSplitFrame">
+          <img id="cmpSplitBase" alt="渲染底图">
+          <div class="split-top" id="cmpSplitTop"><img id="cmpSplitOverlay" alt="实拍叠层"></div>
+          <div class="curtain-handle" id="cmpSplitHandle"><span>⇄</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUEUE DRAWER -->
+  <aside class="queue-drawer" id="queueDrawer" hidden>
+    <div class="panel-head">
+      <strong>渲染任务队列</strong>
+      <div class="row-gap">
+        <button id="btnCancelAllJobs" class="btn-xs danger">取消全部</button>
+        <button id="btnCloseQueue" class="btn-xs">关闭</button>
+      </div>
+    </div>
+    <div class="queue-summary" id="queueSummary"></div>
+    <div class="queue-list" id="queueList"></div>
+  </aside>
+
+  <!-- AUTO GENERATE MODAL -->
+  <dialog id="dlgAutoGen">
+    <form method="dialog" class="modal-body">
+      <h3>自动布机（8 大类专业镜头模板）</h3>
+      <p class="muted small">依据当前项目的 rooms.json 与门窗锚点批量生成候选机位，并自动执行防穿墙与遮挡检测。</p>
+      <div id="autoPresetChecks" class="check-grid"></div>
+      <label class="chk mt8"><input type="checkbox" id="chkReplaceAuto" checked> 替换已有自动生成机位（保留手工机位及评分缓存）</label>
+      <label class="chk mt4"><input type="checkbox" id="chkUseCyclesRay" checked> 若 Cycles Worker 已就绪，使用精准 bpy 射线检测</label>
+      <div class="modal-actions">
+        <button value="cancel" class="btn">取消</button>
+        <button id="btnConfirmAutoGen" value="ok" class="btn primary">开始生成</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- REVIEW MODAL (step through cameras to keep or delete) -->
+  <div class="modal-overlay" id="reviewModal" hidden>
+    <div class="review-box">
+      <div class="panel-head">
+        <strong id="revTitle">逐张过镜审核</strong>
+        <span id="revCounter" class="muted small"></span>
+        <div class="spacer"></div>
+        <button id="btnRevClose" class="btn-xs">关闭 (Esc)</button>
+      </div>
+      <div class="review-stage">
+        <button id="btnRevPrev" class="rev-nav">‹</button>
+        <img id="revImg" alt="机位预览">
+        <div id="revEmpty" class="empty-msg" hidden>尚未渲染 thumb 预览</div>
+        <button id="btnRevNext" class="rev-nav">›</button>
+      </div>
+      <div class="review-meta" id="revMeta"></div>
+      <div class="review-actions">
+        <label class="chk"><input type="checkbox" id="revKeepChk"> 保留在渲染队列 (Space)</label>
+        <button id="btnRevWalk" class="btn">进入 3D 游走微调</button>
+        <div class="spacer"></div>
+        <button id="btnRevDelete" class="btn danger-btn">🗑 删除此机位 (Del)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIRECT RENDER RESULT MODAL -->
+  <div class="modal-overlay" id="directModal" hidden>
+    <div class="review-box">
+      <div class="panel-head">
+        <strong id="directTitle">高清出图完成</strong>
+        <span id="directMeta" class="muted small"></span>
+        <div class="spacer"></div>
+        <a id="directDownload" class="btn-xs primary" download>下载原图</a>
+        <button id="btnDirectClose" class="btn-xs">关闭</button>
+      </div>
+      <div class="review-stage">
+        <img id="directImg" alt="高清渲染图">
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="viewport3d.js"></script>
+  <script src="minimap2d.js"></script>
+  <script src="static-adapter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

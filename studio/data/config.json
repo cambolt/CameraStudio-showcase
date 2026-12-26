@@ -1,0 +1,316 @@
+{
+  "active_project": "anlan_275",
+  "project": {
+    "id": "anlan_275",
+    "name": "安澜上海 275 户型（实景贴图版）"
+  },
+  "tiers": {
+    "draft": {
+      "label": "草图 ~1s",
+      "max_long_edge": 720,
+      "samples": 10,
+      "denoise": true
+    },
+    "thumb": {
+      "label": "缩略图 (480p)",
+      "max_long_edge": 640,
+      "samples": 12,
+      "denoise": true
+    },
+    "preview": {
+      "label": "预览 (720p)",
+      "max_long_edge": 1280,
+      "samples": 24,
+      "denoise": true
+    },
+    "hd": {
+      "label": "高清 (1800×1120)",
+      "max_long_edge": null,
+      "samples": 96,
+      "denoise": true
+    },
+    "ultra": {
+      "label": "超清 (2560px)",
+      "max_long_edge": 2560,
+      "samples": 192,
+      "denoise": true
+    },
+    "vertical_hd": {
+      "label": "竖屏成片 (1080×1920)",
+      "force_size": [
+        1080,
+        1920
+      ],
+      "samples": 96,
+      "denoise": true
+    }
+  },
+  "camera_presets": {
+    "bird": {
+      "code": "bird",
+      "name": "鸟瞰与结构总览",
+      "description": "正交 45° 四向 + 90° 正俯 + 公区斜俯瞰，交代平面流线与分区尺度",
+      "eye_z_range": [
+        12000,
+        45000
+      ],
+      "lens_range": [
+        -25000,
+        -14000
+      ],
+      "aspect": [
+        1800,
+        1120
+      ],
+      "two_point": false,
+      "default_shift_y": 0.0,
+      "show_roof": false,
+      "wall_clearance_mm": 0
+    },
+    "axis": {
+      "code": "axis",
+      "name": "入户与轴线一点透视",
+      "description": "门厅、走廊、客餐厅中轴，强化对称仪式感与跨空间景深穿透",
+      "eye_z_range": [
+        1450,
+        1550
+      ],
+      "lens_range": [
+        20,
+        24
+      ],
+      "aspect": [
+        1800,
+        1120
+      ],
+      "two_point": true,
+      "default_shift_y": 0.03,
+      "show_roof": true,
+      "wall_clearance_mm": 350
+    },
+    "diag": {
+      "code": "diag",
+      "name": "房间主视角与反向回望",
+      "description": "入室对角主视角 + 窗边反向回望，完整交代空间围合",
+      "eye_z_range": [
+        1400,
+        1520
+      ],
+      "lens_range": [
+        16,
+        20
+      ],
+      "aspect": [
+        1800,
+        1120
+      ],
+      "two_point": true,
+      "default_shift_y": 0.035,
+      "show_roof": true,
+      "wall_clearance_mm": 350
+    },
+    "elev": {
+      "code": "elev",
+      "name": "立面正视与建筑杂志视角",
+      "description": "平视正立面，弱化广角畸变，突出石材纹理与立面比例",
+      "eye_z_range": [
+        1250,
+        1400
+      ],
+      "lens_range": [
+        24,
+        35
+      ],
+      "aspect": [
+        1600,
+        1200
+      ],
+      "two_point": true,
+      "default_shift_y": 0.02,
+      "show_roof": true,
+      "wall_clearance_mm": 300
+    },
+    "low": {
+      "code": "low",
+      "name": "低机位与坐姿人视",
+      "description": "模拟沙发/飘窗真实观感，同时拉升层高与吊顶灯带张力",
+      "eye_z_range": [
+        950,
+        1200
+      ],
+      "lens_range": [
+        18,
+        24
+      ],
+      "aspect": [
+        1800,
+        1120
+      ],
+      "two_point": true,
+      "default_shift_y": 0.06,
+      "show_roof": true,
+      "wall_clearance_mm": 320
+    },
+    "detail": {
+      "code": "detail",
+      "name": "局部材质与软装特写",
+      "description": "中长焦压缩景深，展示五金、石纹、收口与软装质感",
+      "eye_z_range": [
+        1050,
+        1450
+      ],
+      "lens_range": [
+        50,
+        85
+      ],
+      "aspect": [
+        1500,
+        1000
+      ],
+      "two_point": false,
+      "default_shift_y": 0.0,
+      "show_roof": true,
+      "wall_clearance_mm": 250
+    },
+    "vert": {
+      "code": "vert",
+      "name": "竖屏实拍对比专用",
+      "description": "9:16 竖屏（1080×1920），方便与实拍走拍帧同屏并排对比",
+      "eye_z_range": [
+        1450,
+        1600
+      ],
+      "lens_range": [
+        16,
+        20
+      ],
+      "aspect": [
+        1080,
+        1920
+      ],
+      "two_point": true,
+      "default_shift_y": 0.02,
+      "show_roof": true,
+      "wall_clearance_mm": 350
+    },
+    "mood": {
+      "code": "mood",
+      "name": "灯光氛围变体",
+      "description": "同一机位切换日景自然光 / 暖调黄昏 / 室内暖灯主景",
+      "eye_z_range": [
+        1400,
+        1550
+      ],
+      "lens_range": [
+        16,
+        24
+      ],
+      "aspect": [
+        1800,
+        1120
+      ],
+      "two_point": true,
+      "default_shift_y": 0.035,
+      "show_roof": true,
+      "wall_clearance_mm": 350
+    }
+  },
+  "lighting_presets": {
+    "day_warm": {
+      "name": "日景暖白（默认）",
+      "description": "贴近安澜 275 基线曝光与室内外光比",
+      "area_scale": 1.0,
+      "area_tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sun_scale": 1.0,
+      "sun_tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_scale": 1.0,
+      "world_tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exposure_offset": 0.0
+    },
+    "day_bright": {
+      "name": "清朗日景",
+      "description": "增强窗外天光与直射阳光，降低室内灯具占比",
+      "area_scale": 0.7,
+      "area_tint": [
+        1.0,
+        0.96,
+        0.92
+      ],
+      "sun_scale": 1.35,
+      "sun_tint": [
+        0.98,
+        0.99,
+        1.0
+      ],
+      "world_scale": 1.25,
+      "world_tint": [
+        0.96,
+        0.98,
+        1.0
+      ],
+      "exposure_offset": 0.15
+    },
+    "dusk_golden": {
+      "name": "暖调黄昏",
+      "description": "压暗天光、拉暖低斜阳光与室内氛围灯",
+      "area_scale": 1.35,
+      "area_tint": [
+        1.0,
+        0.88,
+        0.72
+      ],
+      "sun_scale": 0.65,
+      "sun_tint": [
+        1.0,
+        0.72,
+        0.45
+      ],
+      "world_scale": 0.45,
+      "world_tint": [
+        0.65,
+        0.72,
+        1.0
+      ],
+      "exposure_offset": -0.05
+    },
+    "night_warm": {
+      "name": "室内暖灯主景",
+      "description": "关闭阳光、弱化夜空蓝光，突出吊顶灯带与壁灯层次",
+      "area_scale": 1.85,
+      "area_tint": [
+        1.0,
+        0.85,
+        0.65
+      ],
+      "sun_scale": 0.0,
+      "sun_tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_scale": 0.08,
+      "world_tint": [
+        0.35,
+        0.45,
+        0.75
+      ],
+      "exposure_offset": 0.25
+    }
+  },
+  "worker": {
+    "state": "stopped",
+    "device": "只读"
+  }
+}

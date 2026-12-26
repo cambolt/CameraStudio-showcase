@@ -1,0 +1,2812 @@
+{
+  "project_id": "anlan_275",
+  "cameras": [
+    {
+      "id": "scene_bird",
+      "label": "整屋鸟瞰",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "scene",
+      "eye": [
+        -173.8,
+        -17826.4,
+        38429.3
+      ],
+      "target": [
+        10324.5,
+        5753.1,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 2520,
+      "height": 1480,
+      "ortho_width": 29985.500791961535,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "导入自 scene.json 原始机位 bird",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_bird.jpg",
+          "width": 2520,
+          "height": 1480
+        },
+        "hd": {
+          "url": "../images/scene_bird.jpg",
+          "width": 2520,
+          "height": 1480
+        }
+      }
+    },
+    {
+      "id": "scene_top",
+      "label": "正交俯视",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "scene",
+      "eye": [
+        9980.0,
+        6500.0,
+        46567.5
+      ],
+      "target": [
+        9980.0,
+        6500.0,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 2400,
+      "height": 1520,
+      "ortho_width": 24011.799999999996,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "导入自 scene.json 原始机位 top",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_top.jpg",
+          "width": 2400,
+          "height": 1520
+        },
+        "hd": {
+          "url": "../images/scene_top.jpg",
+          "width": 2400,
+          "height": 1520
+        }
+      }
+    },
+    {
+      "id": "scene_reverse",
+      "label": "北侧回望",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "scene",
+      "eye": [
+        22938.8,
+        31677.7,
+        36039.5
+      ],
+      "target": [
+        10258.7,
+        5679.6,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 2200,
+      "height": 1400,
+      "ortho_width": 26987.43523171126,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "导入自 scene.json 原始机位 reverse",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_reverse.jpg",
+          "width": 2200,
+          "height": 1400
+        },
+        "hd": {
+          "url": "../images/scene_reverse.jpg",
+          "width": 2200,
+          "height": 1400
+        }
+      }
+    },
+    {
+      "id": "scene_public",
+      "label": "客餐厅与书房",
+      "room": "living",
+      "preset_type": "bird",
+      "source": "scene",
+      "eye": [
+        16500.0,
+        -5700.0,
+        14100.0
+      ],
+      "target": [
+        10500.0,
+        5500.0,
+        930.0
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 2000,
+      "height": 1280,
+      "ortho_width": 15500.0,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "导入自 scene.json 原始机位 public",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_public.jpg",
+          "width": 2000,
+          "height": 1280
+        },
+        "hd": {
+          "url": "../images/scene_public.jpg",
+          "width": 2000,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "scene_room01",
+      "label": "01 门厅",
+      "room": "foyer",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        16407.5,
+        9410.0,
+        1370.0
+      ],
+      "target": [
+        16407.5,
+        5200.0,
+        1370.0
+      ],
+      "lens": 25.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0000.jpg",
+      "notes": "导入自 scene.json 原始机位 room01",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room01.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room01.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room02",
+      "label": "02 客厅",
+      "room": "living",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        8810.0,
+        6120.0,
+        1530.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1530.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "导入自 scene.json 原始机位 room02",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room02.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room02.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room03",
+      "label": "03 餐厅与西厨",
+      "room": "dining",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        11820.0,
+        3940.0,
+        1510.0
+      ],
+      "target": [
+        10610.0,
+        7970.0,
+        1510.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "导入自 scene.json 原始机位 room03",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room03.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room03.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room04",
+      "label": "04 书房",
+      "room": "study",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        8660.0,
+        3250.0,
+        1510.0
+      ],
+      "target": [
+        5580.0,
+        2550.0,
+        1510.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N2_1850.jpg",
+      "notes": "导入自 scene.json 原始机位 room04",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room04.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room04.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room05",
+      "label": "05 中厨",
+      "room": "kitchen",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        13260.0,
+        9480.0,
+        1540.0
+      ],
+      "target": [
+        13140.0,
+        12380.0,
+        1540.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P03.jpg",
+      "notes": "导入自 scene.json 原始机位 room05",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room05.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room05.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room06",
+      "label": "06 窗边休闲室",
+      "room": "lounge",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        9620.0,
+        9540.0,
+        1520.0
+      ],
+      "target": [
+        9760.0,
+        12280.0,
+        1520.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N3_0854.jpg",
+      "notes": "导入自 scene.json 原始机位 room06",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room06.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room06.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room07",
+      "label": "07 主卧",
+      "room": "master_bed",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        1150.0,
+        4490.0,
+        1470.0
+      ],
+      "target": [
+        3520.0,
+        2330.0,
+        1470.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1105.jpg",
+      "notes": "导入自 scene.json 原始机位 room07",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room07.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room07.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room08",
+      "label": "08 主衣帽间",
+      "room": "wardrobe",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        4210.0,
+        8140.0,
+        1480.0
+      ],
+      "target": [
+        4150.0,
+        5520.0,
+        1480.0
+      ],
+      "lens": 16.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V4_00060.jpg",
+      "notes": "导入自 scene.json 原始机位 room08",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room08.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room08.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room09",
+      "label": "09 主卫",
+      "room": "master_bath",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        1290.0,
+        8580.0,
+        1460.0
+      ],
+      "target": [
+        1300.0,
+        12400.0,
+        1460.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1522.jpg",
+      "notes": "导入自 scene.json 原始机位 room09",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room09.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room09.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room10",
+      "label": "10 北侧卧室",
+      "room": "north_bed",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        5580.0,
+        9340.0,
+        1500.0
+      ],
+      "target": [
+        3980.0,
+        10960.0,
+        1500.0
+      ],
+      "lens": 17.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V3_00144.jpg",
+      "notes": "导入自 scene.json 原始机位 room10",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room10.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room10.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room11",
+      "label": "11 玄关侧卧室",
+      "room": "east_bed",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        18557.0,
+        3813.0,
+        1480.0
+      ],
+      "target": [
+        16116.0,
+        1826.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": -0.14,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V1_00408.jpg",
+      "notes": "导入自 scene.json 原始机位 room11",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room11.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room11.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room12",
+      "label": "12 套内衣帽间与卫浴",
+      "room": "east_suite",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        19520.0,
+        3370.0,
+        1510.0
+      ],
+      "target": [
+        20240.0,
+        1650.0,
+        1510.0
+      ],
+      "lens": 15.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V1_00948.jpg",
+      "notes": "导入自 scene.json 原始机位 room12",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room12.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room12.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room13",
+      "label": "13 洗衣房",
+      "room": "laundry",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        18390.0,
+        6070.0,
+        1520.0
+      ],
+      "target": [
+        20290.0,
+        5770.0,
+        1520.0
+      ],
+      "lens": 17.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N3_1349.jpg",
+      "notes": "导入自 scene.json 原始机位 room13",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room13.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room13.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room14",
+      "label": "14 客卫",
+      "room": "guest_bath",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        6700.0,
+        10120.0,
+        1500.0
+      ],
+      "target": [
+        6840.0,
+        12400.0,
+        1500.0
+      ],
+      "lens": 16.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V3_01764.jpg",
+      "notes": "导入自 scene.json 原始机位 room14",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room14.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room14.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room15",
+      "label": "15 西阳台",
+      "room": "west_balcony",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        1660.0,
+        6860.0,
+        1480.0
+      ],
+      "target": [
+        -500.0,
+        7310.0,
+        1480.0
+      ],
+      "lens": 17.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0115.jpg",
+      "notes": "导入自 scene.json 原始机位 room15",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room15.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room15.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room16",
+      "label": "16 客餐厅回望",
+      "room": "dining",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        13500.0,
+        3400.0,
+        1510.0
+      ],
+      "target": [
+        6610.0,
+        6600.0,
+        1510.0
+      ],
+      "lens": 21.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "导入自 scene.json 原始机位 room16",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room16.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room16.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room17",
+      "label": "17 东卧看套内衣帽间",
+      "room": "east_suite",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        18100.0,
+        3680.0,
+        1460.0
+      ],
+      "target": [
+        20390.0,
+        4000.0,
+        1460.0
+      ],
+      "lens": 17.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V1_00948.jpg",
+      "notes": "导入自 scene.json 原始机位 room17",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room17.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room17.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "scene_room18",
+      "label": "18 电梯厅",
+      "room": "elevator",
+      "preset_type": "diag",
+      "source": "scene",
+      "eye": [
+        17480.0,
+        9050.0,
+        1480.0
+      ],
+      "target": [
+        15300.0,
+        8500.0,
+        1480.0
+      ],
+      "lens": 16.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V1_00012.jpg",
+      "notes": "导入自 scene.json 原始机位 room18",
+      "renders": {
+        "thumb": {
+          "url": "../images/scene_room18.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/scene_room18.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "bird_sw",
+      "label": "鸟瞰 · 西南 45° 轴测",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "auto",
+      "eye": [
+        -7345.6,
+        -19275.8,
+        35009.0
+      ],
+      "target": [
+        9925.3,
+        5389.6,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": 28334.5,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "正交鸟瞰 az=-35° el=48°",
+      "renders": {
+        "thumb": {
+          "url": "../images/bird_sw.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/bird_sw.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "bird_se",
+      "label": "鸟瞰 · 东南 45° 轴测",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "auto",
+      "eye": [
+        26935.0,
+        -18978.9,
+        35009.0
+      ],
+      "target": [
+        9664.1,
+        5686.4,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": 33281.8,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "正交鸟瞰 az=35° el=48°",
+      "renders": {
+        "thumb": {
+          "url": "../images/bird_se.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/bird_se.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "bird_nw",
+      "label": "鸟瞰 · 西北 45° 轴测",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "auto",
+      "eye": [
+        -7606.8,
+        30351.8,
+        35009.0
+      ],
+      "target": [
+        9664.1,
+        5686.4,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": 33281.8,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "正交鸟瞰 az=-145° el=48°",
+      "renders": {
+        "thumb": {
+          "url": "../images/bird_nw.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/bird_nw.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "bird_ne",
+      "label": "鸟瞰 · 东北 45° 轴测",
+      "room": "whole",
+      "preset_type": "bird",
+      "source": "auto",
+      "eye": [
+        27196.1,
+        30055.0,
+        35009.0
+      ],
+      "target": [
+        9925.3,
+        5389.6,
+        1567.5
+      ],
+      "lens": -18.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": 28334.5,
+      "show_roof": false,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "正交鸟瞰 az=145° el=48°",
+      "renders": {
+        "thumb": {
+          "url": "../images/bird_ne.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/bird_ne.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "axis_foyer_entry",
+      "label": "轴线 · 门厅入户端景",
+      "room": "foyer",
+      "preset_type": "axis",
+      "source": "auto",
+      "eye": [
+        16650.0,
+        9100.0,
+        1500.0
+      ],
+      "target": [
+        16450.0,
+        6200.0,
+        1500.0
+      ],
+      "lens": 21.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0000.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/axis_foyer_entry.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/axis_foyer_entry.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "axis_public_east",
+      "label": "轴线 · 餐厅望西侧书房",
+      "room": "dining",
+      "preset_type": "axis",
+      "source": "auto",
+      "eye": [
+        14200.0,
+        7050.0,
+        1500.0
+      ],
+      "target": [
+        6000.0,
+        7050.0,
+        1500.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/axis_public_east.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/axis_public_east.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "axis_living_dining",
+      "label": "轴线 · 客厅南窗望中轴餐厅",
+      "room": "living",
+      "preset_type": "axis",
+      "source": "auto",
+      "eye": [
+        11200.0,
+        1150.0,
+        1500.0
+      ],
+      "target": [
+        11200.0,
+        8800.0,
+        1500.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/axis_living_dining.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/axis_living_dining.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "axis_dining_living",
+      "label": "轴线 · 餐厅望客厅落地窗",
+      "room": "dining",
+      "preset_type": "axis",
+      "source": "auto",
+      "eye": [
+        11200.0,
+        8800.0,
+        1500.0
+      ],
+      "target": [
+        11200.0,
+        800.0,
+        1500.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/axis_dining_living.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/axis_dining_living.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "axis_master_suite",
+      "label": "轴线 · 主卧廊道望向梳妆台",
+      "room": "wardrobe",
+      "preset_type": "axis",
+      "source": "auto",
+      "eye": [
+        4350.0,
+        8250.0,
+        1480.0
+      ],
+      "target": [
+        4200.0,
+        5200.0,
+        1480.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V4_00060.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/axis_master_suite.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/axis_master_suite.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "diag_foyer_rev",
+      "label": "回望 · 门厅（端景看入户门）",
+      "room": "foyer",
+      "preset_type": "diag",
+      "source": "auto",
+      "eye": [
+        16650.0,
+        6350.0,
+        1480.0
+      ],
+      "target": [
+        16650.0,
+        9600.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V1_00012.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/diag_foyer_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/diag_foyer_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "diag_living_rev",
+      "label": "回望 · 客厅（窗边望沙发与餐厅）",
+      "room": "living",
+      "preset_type": "diag",
+      "source": "auto",
+      "eye": [
+        13100.0,
+        1400.0,
+        1480.0
+      ],
+      "target": [
+        9200.0,
+        5600.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0452.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/diag_living_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/diag_living_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "diag_study_rev",
+      "label": "回望 · 书房（南窗望客厅）",
+      "room": "study",
+      "preset_type": "diag",
+      "source": "auto",
+      "eye": [
+        5450.0,
+        1450.0,
+        1480.0
+      ],
+      "target": [
+        8200.0,
+        3800.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N2_1885.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/diag_study_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/diag_study_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "diag_master_bed_rev",
+      "label": "回望 · 主卧（窗边望床尾衣帽）",
+      "room": "master_bed",
+      "preset_type": "diag",
+      "source": "auto",
+      "eye": [
+        1350.0,
+        1500.0,
+        1480.0
+      ],
+      "target": [
+        3850.0,
+        4700.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1130.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/diag_master_bed_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/diag_master_bed_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "diag_laundry_rev",
+      "label": "回望 · 洗衣房（内看门洞）",
+      "room": "laundry",
+      "preset_type": "diag",
+      "source": "auto",
+      "eye": [
+        19950.0,
+        6100.0,
+        1460.0
+      ],
+      "target": [
+        18300.0,
+        6000.0,
+        1460.0
+      ],
+      "lens": 16.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N3_1349.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/diag_laundry_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/diag_laundry_rev.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "elev_living_wall",
+      "label": "立面 · 客厅石材背景墙",
+      "room": "living",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        8950.0,
+        2370.0,
+        1360.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1360.0
+      ],
+      "lens": 26.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_living_wall.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_living_wall.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_dining_mural",
+      "label": "立面 · 餐厅水墨壁画",
+      "room": "dining",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        11550.0,
+        7600.0,
+        1380.0
+      ],
+      "target": [
+        8300.0,
+        7600.0,
+        1380.0
+      ],
+      "lens": 26.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_dining_mural.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_dining_mural.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_dining_island",
+      "label": "立面 · 弧形西厨岛台",
+      "room": "dining",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        9350.0,
+        6900.0,
+        1320.0
+      ],
+      "target": [
+        11820.0,
+        6900.0,
+        1320.0
+      ],
+      "lens": 26.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0452.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_dining_island.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_dining_island.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_study_desk",
+      "label": "立面 · 书房书桌展示格",
+      "room": "study",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        7650.0,
+        2550.0,
+        1320.0
+      ],
+      "target": [
+        5580.0,
+        2550.0,
+        1320.0
+      ],
+      "lens": 24.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N2_1850.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_study_desk.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_study_desk.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_master_bed",
+      "label": "立面 · 主卧床头主墙",
+      "room": "master_bed",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        880.0,
+        2330.0,
+        1300.0
+      ],
+      "target": [
+        3520.0,
+        2330.0,
+        1300.0
+      ],
+      "lens": 24.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1105.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_master_bed.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_master_bed.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_master_bath",
+      "label": "立面 · 主卫浴缸与窗景",
+      "room": "master_bath",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        1300.0,
+        9600.0,
+        1300.0
+      ],
+      "target": [
+        1300.0,
+        12400.0,
+        1300.0
+      ],
+      "lens": 24.0,
+      "shift_y": 0.01,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1522.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_master_bath.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_master_bath.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "elev_guest_bath",
+      "label": "立面 · 客卫镜柜台盆",
+      "room": "guest_bath",
+      "preset_type": "elev",
+      "source": "auto",
+      "eye": [
+        6720.0,
+        10650.0,
+        1300.0
+      ],
+      "target": [
+        6720.0,
+        12520.0,
+        1300.0
+      ],
+      "lens": 24.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1600,
+      "height": 1200,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/V3_01764.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/elev_guest_bath.jpg",
+          "width": 1600,
+          "height": 1200
+        },
+        "hd": {
+          "url": "../images/elev_guest_bath.jpg",
+          "width": 1600,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "low_living_sofa",
+      "label": "低机位 · 客厅沙发平视",
+      "room": "living",
+      "preset_type": "low",
+      "source": "auto",
+      "eye": [
+        8950.0,
+        5150.0,
+        1050.0
+      ],
+      "target": [
+        12200.0,
+        2100.0,
+        1050.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.045,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/low_living_sofa.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/low_living_sofa.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "low_study_chair",
+      "label": "低机位 · 书房坐姿视角",
+      "room": "study",
+      "preset_type": "low",
+      "source": "auto",
+      "eye": [
+        7600.0,
+        3900.0,
+        1080.0
+      ],
+      "target": [
+        5400.0,
+        1900.0,
+        1080.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.04,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N2_1885.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/low_study_chair.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/low_study_chair.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "low_master_bed",
+      "label": "低机位 · 主卧床边仰望",
+      "room": "master_bed",
+      "preset_type": "low",
+      "source": "auto",
+      "eye": [
+        1100.0,
+        4200.0,
+        1020.0
+      ],
+      "target": [
+        3400.0,
+        2000.0,
+        1020.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.045,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1130.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/low_master_bed.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/low_master_bed.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "low_dining_table",
+      "label": "低机位 · 餐桌坐姿望中岛",
+      "room": "dining",
+      "preset_type": "low",
+      "source": "auto",
+      "eye": [
+        9300.0,
+        8250.0,
+        1080.0
+      ],
+      "target": [
+        12600.0,
+        6500.0,
+        1080.0
+      ],
+      "lens": 20.0,
+      "shift_y": 0.04,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0838.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/low_dining_table.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/low_dining_table.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "detail_living_stone",
+      "label": "特写 · 客厅奢石肌理",
+      "room": "living",
+      "preset_type": "detail",
+      "source": "auto",
+      "eye": [
+        9300.0,
+        3200.0,
+        1250.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1200.0
+      ],
+      "lens": 55.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1500,
+      "height": 1000,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/detail_living_stone.jpg",
+          "width": 1500,
+          "height": 1000
+        },
+        "hd": {
+          "url": "../images/detail_living_stone.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      }
+    },
+    {
+      "id": "detail_dining_art",
+      "label": "特写 · 餐区水墨壁画",
+      "room": "dining",
+      "preset_type": "detail",
+      "source": "auto",
+      "eye": [
+        10850.0,
+        7600.0,
+        1450.0
+      ],
+      "target": [
+        8300.0,
+        7600.0,
+        1400.0
+      ],
+      "lens": 45.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1500,
+      "height": 1000,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/detail_dining_art.jpg",
+          "width": 1500,
+          "height": 1000
+        },
+        "hd": {
+          "url": "../images/detail_dining_art.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      }
+    },
+    {
+      "id": "detail_island_top",
+      "label": "特写 · 弧形中岛台面",
+      "room": "dining",
+      "preset_type": "detail",
+      "source": "auto",
+      "eye": [
+        10100.0,
+        6650.0,
+        1320.0
+      ],
+      "target": [
+        11820.0,
+        6900.0,
+        960.0
+      ],
+      "lens": 50.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1500,
+      "height": 1000,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0452.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/detail_island_top.jpg",
+          "width": 1500,
+          "height": 1000
+        },
+        "hd": {
+          "url": "../images/detail_island_top.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      }
+    },
+    {
+      "id": "detail_foyer_console",
+      "label": "特写 · 门厅挂画与台面",
+      "room": "foyer",
+      "preset_type": "detail",
+      "source": "auto",
+      "eye": [
+        16450.0,
+        8200.0,
+        1350.0
+      ],
+      "target": [
+        16450.0,
+        6900.0,
+        1250.0
+      ],
+      "lens": 55.0,
+      "shift_y": 0.0,
+      "two_point": false,
+      "width": 1500,
+      "height": 1000,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0000.jpg",
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/detail_foyer_console.jpg",
+          "width": 1500,
+          "height": 1000
+        },
+        "hd": {
+          "url": "../images/detail_foyer_console.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      }
+    },
+    {
+      "id": "vert_foyer",
+      "label": "竖屏 · 门厅入户实拍对照",
+      "room": "foyer",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        16407.0,
+        8950.0,
+        1500.0
+      ],
+      "target": [
+        16450.0,
+        6500.0,
+        1500.0
+      ],
+      "lens": 17.0,
+      "shift_y": 0.0,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0000.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_foyer.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_foyer.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_foyer.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_living",
+      "label": "竖屏 · 客厅主视角对照",
+      "room": "living",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        8810.0,
+        5600.0,
+        1480.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1480.0
+      ],
+      "lens": 17.0,
+      "shift_y": -0.015,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/H_P08.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_living.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_living.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_living.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_dining_island",
+      "label": "竖屏 · 餐厅中岛对照",
+      "room": "dining",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        9350.0,
+        6200.0,
+        1480.0
+      ],
+      "target": [
+        12050.0,
+        7500.0,
+        1480.0
+      ],
+      "lens": 17.0,
+      "shift_y": -0.015,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_0452.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_dining_island.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_dining_island.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_dining_island.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_dining_mural",
+      "label": "竖屏 · 餐区壁画对照",
+      "room": "dining",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        10610.0,
+        5200.0,
+        1480.0
+      ],
+      "target": [
+        10610.0,
+        8200.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": -0.01,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/P_P01.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_dining_mural.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_dining_mural.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_dining_mural.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_study",
+      "label": "竖屏 · 书房书桌对照",
+      "room": "study",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        8150.0,
+        3250.0,
+        1480.0
+      ],
+      "target": [
+        5580.0,
+        2550.0,
+        1480.0
+      ],
+      "lens": 17.0,
+      "shift_y": -0.015,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N2_1850.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_study.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_study.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_study.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_master_bed",
+      "label": "竖屏 · 主卧床头对照",
+      "room": "master_bed",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        1150.0,
+        4490.0,
+        1460.0
+      ],
+      "target": [
+        3520.0,
+        2330.0,
+        1460.0
+      ],
+      "lens": 17.0,
+      "shift_y": -0.015,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1105.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_master_bed.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_master_bed.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_master_bed.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "vert_master_bath",
+      "label": "竖屏 · 主卫浴缸对照",
+      "room": "master_bath",
+      "preset_type": "vert",
+      "source": "auto",
+      "eye": [
+        1290.0,
+        9350.0,
+        1460.0
+      ],
+      "target": [
+        1300.0,
+        12400.0,
+        1460.0
+      ],
+      "lens": 16.0,
+      "shift_y": -0.01,
+      "two_point": true,
+      "width": 1080,
+      "height": 1920,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "day_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": "curated/N1_1522.jpg",
+      "notes": "9:16 竖屏实拍对比专用机位",
+      "renders": {
+        "thumb": {
+          "url": "../images/vert_master_bath.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "hd": {
+          "url": "../images/vert_master_bath.jpg",
+          "width": 1080,
+          "height": 1920
+        },
+        "vertical_hd": {
+          "url": "../images/vert_master_bath.jpg",
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    {
+      "id": "mood_living_dusk",
+      "label": "氛围 · 客厅黄昏暖调",
+      "room": "living",
+      "preset_type": "mood",
+      "source": "auto",
+      "eye": [
+        8810.0,
+        5600.0,
+        1500.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1500.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "dusk_golden",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/mood_living_dusk.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/mood_living_dusk.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "mood_living_night",
+      "label": "氛围 · 客厅暖灯夜景",
+      "room": "living",
+      "preset_type": "mood",
+      "source": "auto",
+      "eye": [
+        8810.0,
+        5600.0,
+        1500.0
+      ],
+      "target": [
+        11850.0,
+        2370.0,
+        1500.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "night_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/mood_living_night.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/mood_living_night.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "mood_dining_dusk",
+      "label": "氛围 · 餐厅黄昏",
+      "room": "dining",
+      "preset_type": "mood",
+      "source": "auto",
+      "eye": [
+        11820.0,
+        4400.0,
+        1500.0
+      ],
+      "target": [
+        10610.0,
+        7970.0,
+        1500.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "dusk_golden",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/mood_dining_dusk.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/mood_dining_dusk.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "mood_dining_night",
+      "label": "氛围 · 餐厅暖灯主景",
+      "room": "dining",
+      "preset_type": "mood",
+      "source": "auto",
+      "eye": [
+        11820.0,
+        4400.0,
+        1500.0
+      ],
+      "target": [
+        10610.0,
+        7970.0,
+        1500.0
+      ],
+      "lens": 19.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "night_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/mood_dining_night.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/mood_dining_night.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    },
+    {
+      "id": "mood_master_night",
+      "label": "氛围 · 主卧夜灯",
+      "room": "master_bed",
+      "preset_type": "mood",
+      "source": "auto",
+      "eye": [
+        1150.0,
+        4490.0,
+        1480.0
+      ],
+      "target": [
+        3520.0,
+        2330.0,
+        1480.0
+      ],
+      "lens": 18.0,
+      "shift_y": 0.015,
+      "two_point": true,
+      "width": 1800,
+      "height": 1120,
+      "ortho_width": null,
+      "show_roof": true,
+      "hidden_groups": [],
+      "exposure": null,
+      "lighting": "night_warm",
+      "rating": 0,
+      "status": "pending",
+      "selected_for_render": true,
+      "ref_image": null,
+      "notes": "",
+      "renders": {
+        "thumb": {
+          "url": "../images/mood_master_night.jpg",
+          "width": 1800,
+          "height": 1120
+        },
+        "hd": {
+          "url": "../images/mood_master_night.jpg",
+          "width": 1800,
+          "height": 1120
+        }
+      }
+    }
+  ]
+}
